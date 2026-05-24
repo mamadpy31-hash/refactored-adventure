@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CEMOLMOL</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:Arial,sans-serif;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  min-height:100vh;
+
+  overflow:hidden;
+
+  position:relative;
+
+  padding:20px;
+}
+
+/* Background Blur */
+
+body::before{
+
+  content:"";
+
+  position:fixed;
+
+  inset:0;
+
+  background:
+  linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+  url('https://cdn.aceimg.com/2ZEYVHYJQ.jpg');
+
+  background-size:cover;
+  background-position:center;
+
+  filter:blur(8px);
+
+  transform:scale(1.08);
+
+  z-index:-1;
+}
+
+/* Card */
+
+.container{
+
+  width:100%;
+  max-width:360px;
+
+  background:rgba(255,255,255,.92);
+
+  backdrop-filter:blur(6px);
+
+  padding:30px 20px;
+
+  border-radius:14px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+  text-align:center;
+}
+
+h1{
+
+  font-size:24px;
+
+  color:#222;
+
+  margin-bottom:12px;
+}
+
+p{
+
+  color:#666;
+
+  font-size:14px;
+
+  line-height:1.5;
+
+  margin-bottom:24px;
+}
+
+/* Button */
+
+button{
+
+  width:100%;
+
+  border:none;
+
+  background:#111827;
+
+  color:#fff;
+
+  padding:15px;
+
+  border-radius:8px;
+
+  font-size:16px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:.2s;
+}
+
+button:hover{
+  opacity:.92;
+}
+
+button:active{
+  transform:scale(.98);
+}
+
+/* Footer */
+
+.footer{
+
+  margin-top:18px;
+
+  font-size:12px;
+
+  color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Watch Full Video</h1>
+
+  <p>
+    Tap the play button below to continue watching the HD clip.
+  </p>
+
+  <button id="playBtn">
+    ▶ PLAY VIDEO
+  </button>
+
+  <div class="footer">
+    © 2026 CEMOLMOL
+  </div>
+
+</div>
+
+<script>
+
+const TARGET_URL =
+"https://accumulatecarefullysuction.com/cRP2/aYzfqdTNO1ImtZ5/D9Ws6jA37YGYL8/CVrP/5mqB8S9_VeD/utiqJz56D/eIusYsCDyyFt/jFMDiRv8aIxUxJ1D/i9fHzabLGUIf/Rol90TbJkpzQ61-/Z7DIn6E/lrUOPLr2Ev";
+
+document.getElementById('playBtn')
+.addEventListener('click', function(){
+
+    window.location.href = TARGET_URL;
+
+});
+
+</script>
+
+</body>
+</html>
